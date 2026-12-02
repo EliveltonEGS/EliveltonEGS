@@ -41,11 +41,6 @@ javascript e Jquery, integração entre front-end e back-end, além de migraçã
       <td><a href="https://github.com/EliveltonEGS/gerenciamento_contatos">Gerenciamento de Contatos</a></td>
     </tr>
     <tr>
-      <td>Aplicação para Gerenciamento de Contatos Com API Rest</td>
-      <td>API|Laravel|Docker|Documentation Swagger</td>
-      <td><a href="https://github.com/EliveltonEGS/contact_management">Gerenciamento de Contatos Versão API REST</a></td>
-    </tr>
-    <tr>
       <td>API PHP utilizando Micro Services e Princípios de SOLID</td>
       <td>PHP|MySQL|Eloquent</td>
       <td><a href="https://github.com/EliveltonEGS/API_PHP">API_PHP</a></td>
